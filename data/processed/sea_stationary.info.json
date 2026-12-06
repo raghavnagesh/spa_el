@@ -1,0 +1,27 @@
+{
+  "label_map": {
+    "0": 0,
+    "1": 1
+  },
+  "feature_names": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+  ],
+  "meta": {
+    "name": "sea_stationary",
+    "drift_type": "none",
+    "drift_points": [],
+    "n": 8000,
+    "n_features": 5,
+    "n_classes": 2,
+    "description": "SEA concept 0 only (control stream).",
+    "synthetic": true,
+    "class_distribution": {
+      "0": 5180,
+      "1": 2820
+    }
+  }
+}

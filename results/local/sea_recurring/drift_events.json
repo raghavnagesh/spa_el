@@ -1,0 +1,88 @@
+{
+ "AES (proposed)": [
+  {
+   "t": 2111,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 2111,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 2175,
+   "kind": "ensemble"
+  },
+  {
+   "t": 2175,
+   "kind": "replaced_worst",
+   "member": "HT-mc"
+  },
+  {
+   "t": 2175,
+   "kind": "replaced_worst",
+   "member": "EFDT"
+  },
+  {
+   "t": 2207,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 4255,
+   "kind": "member_drift",
+   "member": "EFDT"
+  },
+  {
+   "t": 4255,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 4351,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 4415,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 4703,
+   "kind": "member_drift",
+   "member": "HT-mc"
+  },
+  {
+   "t": 6079,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 6111,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 6207,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 6207,
+   "kind": "member_drift",
+   "member": "EFDT"
+  },
+  {
+   "t": 6783,
+   "kind": "member_drift",
+   "member": "HT-mc"
+  },
+  {
+   "t": 7551,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  }
+ ]
+}

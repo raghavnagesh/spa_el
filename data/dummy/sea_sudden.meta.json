@@ -1,0 +1,23 @@
+{
+  "name": "sea_sudden",
+  "drift_type": "sudden",
+  "drift_points": [
+    {
+      "pos": 2000,
+      "width": 1
+    },
+    {
+      "pos": 4000,
+      "width": 1
+    },
+    {
+      "pos": 6000,
+      "width": 1
+    }
+  ],
+  "n": 8000,
+  "n_features": 5,
+  "n_classes": 2,
+  "description": "Concepts 0->1->2->3, abrupt switches.",
+  "synthetic": true
+}

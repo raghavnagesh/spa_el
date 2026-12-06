@@ -1,0 +1,17 @@
+dataset,engine,batch_id,n,batch_total_seconds,rss_mb,cpu_percent
+blobs_imbalanced_drift,local,0,500,4.661185800010571,240.603136,96.3
+blobs_imbalanced_drift,local,1,500,4.844580300006783,240.603136,97.4
+blobs_imbalanced_drift,local,2,500,4.920670799998334,240.603136,96.8
+blobs_imbalanced_drift,local,3,500,4.603394400008256,240.603136,96.3
+blobs_imbalanced_drift,local,4,500,5.010951600008411,240.361472,98.1
+blobs_imbalanced_drift,local,5,500,5.571096100000432,240.390144,97.5
+blobs_imbalanced_drift,local,6,500,5.655141800001729,240.39424,99.2
+blobs_imbalanced_drift,local,7,500,6.431010200001765,240.47616,96.3
+blobs_imbalanced_drift,local,8,500,6.546660699998029,239.734784,97.9
+blobs_imbalanced_drift,local,9,500,6.547565799992299,239.767552,97.6
+blobs_imbalanced_drift,local,10,500,4.9442209000117145,239.767552,98.1
+blobs_imbalanced_drift,local,11,500,5.086894800013397,224.493568,99.1
+blobs_imbalanced_drift,local,12,500,4.868782000005012,230.739968,99.4
+blobs_imbalanced_drift,local,13,500,5.375527199998032,231.661568,97.7
+blobs_imbalanced_drift,local,14,500,5.522350500017637,231.677952,97.2
+blobs_imbalanced_drift,local,15,500,5.595523500000127,231.682048,96.9

@@ -1,0 +1,10 @@
+{
+  "name": "sea_stationary",
+  "drift_type": "none",
+  "drift_points": [],
+  "n": 8000,
+  "n_features": 5,
+  "n_classes": 2,
+  "description": "SEA concept 0 only (control stream).",
+  "synthetic": true
+}

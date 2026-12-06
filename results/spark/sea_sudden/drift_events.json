@@ -1,0 +1,73 @@
+{
+ "AES (proposed)": [
+  {
+   "t": 895,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 895,
+   "kind": "member_drift",
+   "member": "EFDT"
+  },
+  {
+   "t": 895,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 927,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 1503,
+   "kind": "member_drift",
+   "member": "LR"
+  },
+  {
+   "t": 1631,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 1631,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 1631,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 2399,
+   "kind": "member_drift",
+   "member": "HT-nba"
+  },
+  {
+   "t": 2399,
+   "kind": "member_drift",
+   "member": "GNB"
+  },
+  {
+   "t": 2431,
+   "kind": "ensemble"
+  },
+  {
+   "t": 2431,
+   "kind": "member_drift",
+   "member": "HAT"
+  },
+  {
+   "t": 2431,
+   "kind": "member_drift",
+   "member": "EFDT"
+  },
+  {
+   "t": 2431,
+   "kind": "replaced_worst",
+   "member": "HT-mc"
+  }
+ ]
+}

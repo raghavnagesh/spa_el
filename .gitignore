@@ -1,0 +1,11 @@
+.venv/
+# hadoop/
+__pycache__/
+*.pyc
+# results/*
+# !results/.gitkeep
+# data/raw/*
+# data/dummy/*
+# data/processed/*
+# data/stream/*
+# !data/*/.gitkeep

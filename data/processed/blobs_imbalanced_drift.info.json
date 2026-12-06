@@ -1,0 +1,40 @@
+{
+  "label_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+  },
+  "feature_names": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+  ],
+  "meta": {
+    "name": "blobs_imbalanced_drift",
+    "drift_type": "sudden+incremental",
+    "drift_points": [
+      {
+        "pos": 2666,
+        "width": 1
+      },
+      {
+        "pos": 5333,
+        "width": 1333
+      }
+    ],
+    "n": 8000,
+    "n_features": 5,
+    "n_classes": 4,
+    "description": "4 imbalanced classes; sudden drift at n/3, incremental drift around 2n/3.",
+    "synthetic": true,
+    "class_distribution": {
+      "0": 2080,
+      "1": 1256,
+      "2": 1898,
+      "3": 2766
+    }
+  }
+}

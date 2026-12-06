@@ -1,0 +1,23 @@
+{
+  "name": "sea_gradual",
+  "drift_type": "gradual",
+  "drift_points": [
+    {
+      "pos": 2000,
+      "width": 500
+    },
+    {
+      "pos": 4000,
+      "width": 500
+    },
+    {
+      "pos": 6000,
+      "width": 500
+    }
+  ],
+  "n": 8000,
+  "n_features": 5,
+  "n_classes": 2,
+  "description": "Concepts 0->1->2->3, sigmoid mixing over a transition zone.",
+  "synthetic": true
+}

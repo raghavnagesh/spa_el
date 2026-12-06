@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+#  Adaptive Ensemble Selection for Non-Stationary Data Streams - configuration
+# ---------------------------------------------------------------------------
+seed: 42
+
+paths:
+  raw: data/raw              # real datasets are dumped here by scripts/download_real_data.py
+  dummy: data/dummy          # synthetic (dummy) streams
+  processed: data/processed  # preprocessed streams (f0..fN, target, seq)
+  stream: data/stream        # micro-batch files consumed by Spark Structured Streaming
+  results: results
+
+# ----------------------------- dummy / synthetic ---------------------------
+dummy:
+  n_instances: 8000
+  noise: 0.10
+  datasets:
+    - sea_stationary          # no drift (control)
+    - sea_sudden              # 3 sudden drifts
+    - sea_gradual             # 3 gradual drifts
+    - sea_recurring           # A -> B -> A -> B (recurring concepts)
+    - blobs_imbalanced_drift  # 4-class, imbalanced, sudden + incremental drift
+
+# ------------------------------ real datasets ------------------------------
+# Files are created by:  python scripts/download_real_data.py   (or run.bat data)
+real:
+  max_instances: 10000       # cap per stream (pure-python online learners are slow)
+  datasets:
+    electricity:      {file: electricity.csv,      max_instances: 10000}
+    airlines:         {file: airlines.csv,         max_instances: 10000}
+    covertype:        {file: covertype.csv,        max_instances: 10000}
+    kddcup99:         {file: kddcup99.csv,         max_instances: 10000}
+    gas_sensor_drift: {file: gas_sensor_drift.csv, max_instances: 8000, drop: [batch_id]}
+
+# ------------------------------- preprocessing -----------------------------
+preprocess:
+  warmup: 1000               # statistics (median / mean / std) come from the first N instances only
+  onehot_max_cardinality: 10 # categorical <= N values -> one-hot, otherwise ordinal code
+  clip: 10.0
+
+# -------------------------------- streaming --------------------------------
+stream:
+  batch_size: 500            # instances per micro-batch (= one file per Spark trigger)
+
+# ------------------------------- evaluation --------------------------------
+evaluation:
+  window: 500                # sliding window for prequential accuracy curves
+  recovery_window: 300       # window used for drift-recovery measurement
+  recovery_fraction: 0.95    # recovered when windowed acc >= fraction * pre-drift acc
+  detection_window: 1000     # an alarm within this many instances after a drift counts as a detection
+  memory_every_batches: 4    # model size is sampled every N batches
+
+# ----------------------------------- models --------------------------------
+models:
+  n_members: 5               # size of the bagging-style baselines
+  run: [ht, hat, gnb, oza_bag, adwin_bag, lev_bag, arf, static_ens, aes]
+
+# Proposed method (see src/ade/models/adaptive_ensemble.py)
+aes:
+  top_k: 3
+  fading: 0.995
+  alert_fading: 0.95
+  alert_length: 300
+  weight_temp: 20.0
+  prior_count: 20.0
+  member_detector: adwin     # adwin | ddm | eddm | hddm_w | page_hinkley
+  ensemble_detector: adwin
+  member_delta: 0.002
+  ensemble_delta: 0.002
+  min_member_age: 150
+  replay_size: 200
+  replace_worst: 2
+  log_every: 50
+
+# ------------------------------------ Spark --------------------------------
+spark:
+  enabled: true
+  datasets: [sea_sudden]     # streams pushed through Spark Structured Streaming (dummy mode)
+  real_datasets: [electricity]
+  driver_memory: 2g
+  shuffle_partitions: 2
+  producer_interval_seconds: 0.05
